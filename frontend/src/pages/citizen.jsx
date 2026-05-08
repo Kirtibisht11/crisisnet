@@ -11,7 +11,7 @@ import {
 import EmergencyPanel from '../components/EmergencyPanel';
 import CitizenProfileCard from '../components/CitizenProfileCard';
 import MapView from '../components/MapView';
-import CrisisCompanion from '../components/crisisCompanion';
+import CrisisCompanion from '../components/CrisisCompanion';
 
 
 const getCrisisStyle = (type) => {
